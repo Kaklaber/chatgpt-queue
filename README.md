@@ -6,7 +6,7 @@ Plain JavaScript. No dependencies, no tracking, no network requests.
 
 ## Install
 
-Install from **Firefox Add-ons**: `ADD_STORE_LINK_HERE`
+Install from **Firefox Add-ons**: `https://addons.mozilla.org/en-US/firefox/addon/queue-for-chatgpt/`
 
 ## Shortcuts & Controls
 
